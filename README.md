@@ -1,4 +1,3 @@
-
 # Neovim Configuration
 
 My personal Neovim configuration, built on top of [LazyVim](https://github.com/LazyVim/LazyVim).
@@ -53,7 +52,7 @@ The configuration follows LazyVim's modular structure:
 ### Requirements
 
 - Neovim
-- Git
+- Git — install it without administrator privileges using [Windows No-Admin Dev Setup](https://github.com/romanianunion-glitch/windows-no-admin-dev-setup).
 - A working terminal environment
 
 Additional tools and dependencies may be required by individual plugins.
@@ -63,7 +62,7 @@ Additional tools and dependencies may be required by individual plugins.
 Clone the repository into Neovim's configuration directory:
 
 ```powershell
-git clone https://github.com/USERNAME/neovim-config.git "$env:LOCALAPPDATA\nvim"
+git clone https://github.com/USERNAME/neovim-config.git "$env:LOCALAPPDATA\\nvim"
 ```
 
 Replace `USERNAME` with your GitHub username.
