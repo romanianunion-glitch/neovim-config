@@ -52,7 +52,7 @@ The configuration follows LazyVim's modular structure:
 ### Requirements
 
 - Neovim
-- Git — install it without administrator privileges using [Windows No-Admin Dev Setup](https://github.com/romanianunion-glitch/windows-no-admin-dev-setup).
+- Git (if installing Git triggers a UAC prompt requiring an administrator password, use [Windows No-Admin Dev Setup](https://github.com/romanianunion-glitch/windows-no-admin-dev-setup) to install it without administrator privileges.)
 - A working terminal environment
 
 Additional tools and dependencies may be required by individual plugins.
